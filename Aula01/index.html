@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="minhaDiv">
+
+    </div>
+
+    <script>
+        var minhaDiv = document.getElementById("minhaDiv")
+        minhaDiv.style.color = "black" // cor da minhaDiv
+        // cada style é um bloco, pra modificar o bloco se deve entrar nele de novo
+        minhaDiv.style.width = "50%" // resolução da cor para minhaDiv
+        minhaDiv.style.background = "green" // cor de fundo da minhaDiv
+        minhaDiv.innerHTML += "<strong>galerinha</strong>" // texto da minhaDiv
+    </script>
+
+    <hr>
+    <input type="text" placeholder="Nome do Produto: " id="txtNome"/>
+    <button onclick="adicionar()"> Adicionar </button>
+    <h1> Lista de Produtos </h1>
+    <div id="divProdutos"></div>
+    <script>
+        function adicionar(){
+            var divProdutos = document.getElementById("divProdutos")
+            var nome = document.getElementById("txtNome").value
+            if (nome != "") {
+                divProdutos.innerHTML += nome + "<br>"
+            }
+        }
+    </script>
+
+</body>
+</html>
